@@ -1,0 +1,10 @@
+/Users/sergiomendes/Downloads/vendas/src/main/java/br/icev/vendas/Carrinho.java
+/Users/sergiomendes/Downloads/vendas/src/main/java/br/icev/vendas/Estoque.java
+/Users/sergiomendes/Downloads/vendas/src/main/java/br/icev/vendas/GatewayPagamento.java
+/Users/sergiomendes/Downloads/vendas/src/main/java/br/icev/vendas/Pedido.java
+/Users/sergiomendes/Downloads/vendas/src/main/java/br/icev/vendas/PoliticaDesconto.java
+/Users/sergiomendes/Downloads/vendas/src/main/java/br/icev/vendas/Produto.java
+/Users/sergiomendes/Downloads/vendas/src/main/java/br/icev/vendas/UtilDinheiro.java
+/Users/sergiomendes/Downloads/vendas/src/main/java/br/icev/vendas/excecoes/ErroPagamentoException.java
+/Users/sergiomendes/Downloads/vendas/src/main/java/br/icev/vendas/excecoes/QuantidadeInvalidaException.java
+/Users/sergiomendes/Downloads/vendas/src/main/java/br/icev/vendas/excecoes/SemEstoqueException.java
